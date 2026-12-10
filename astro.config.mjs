@@ -23,4 +23,10 @@ export default defineConfig({
       },
     },
   ],
+  redirects: {
+        '/maven': {
+            status: 302,
+            destination: `browse/`,
+        },
+    },
 });
